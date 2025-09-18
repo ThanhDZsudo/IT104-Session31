@@ -1,0 +1,28 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "bài viết 1",
+      "author": "ảnh bài viết 1",
+      "date": "18/9/2025",
+      "status": true,
+      "content": "nội dung bài viết 1"
+    },
+    {
+      "id": 2,
+      "title": "bài viết 2",
+      "author": "ảnh bài viết 2",
+      "date": "18/9/2025",
+      "status": true,
+      "content": "nội dung bài viết 2"
+    },
+    {
+      "id": 3,
+      "title": "bài viết 3",
+      "author": "ảnh bài viết 3",
+      "date": "18/9/2025",
+      "status": true,
+      "content": "nội dung bài viết 3"
+    }
+  ]
+}
